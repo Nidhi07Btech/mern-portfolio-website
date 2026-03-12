@@ -1,0 +1,87 @@
+/* RESET */
+
+*,
+*::before,
+*::after{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+/* ROOT */
+
+html{
+scroll-behavior:smooth;
+height:100%;
+}
+
+/* ROOT REACT CONTAINER */
+
+#root{
+width:100%;
+min-height:100vh;
+}
+
+/* BODY */
+
+body{
+font-family:'Segoe UI',system-ui,-apple-system,BlinkMacSystemFont,
+Roboto,Arial,sans-serif;
+background:#f4f7fb;
+color:#333;
+width:100%;
+min-height:100vh;
+overflow-x:hidden;
+line-height:1.6;
+}
+
+/* LINKS */
+
+a{
+text-decoration:none;
+color:inherit;
+}
+
+/* BUTTON RESET */
+
+button{
+font-family:inherit;
+cursor:pointer;
+border:none;
+background:none;
+}
+
+/* INPUTS */
+
+input,
+textarea,
+button{
+font-family:inherit;
+outline:none;
+}
+
+/* IMAGES */
+
+img{
+max-width:100%;
+display:block;
+}
+
+/* LIST RESET */
+
+ul,
+ol{
+list-style:none;
+}
+
+/* HEADINGS */
+
+h1,h2,h3,h4,h5,h6{
+font-weight:600;
+}
+
+/* PARAGRAPHS */
+
+p{
+line-height:1.6;
+}
